@@ -216,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/varshithboorla/leetcode-solutions/tree/master/0042-trapping-rain-water) |
+| [0086-partition-list](https://github.com/varshithboorla/leetcode-solutions/tree/master/0086-partition-list) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/varshithboorla/leetcode-solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/varshithboorla/leetcode-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Number Theory
@@ -277,4 +278,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/varshithboorla/leetcode-solutions/tree/master/2256-minimum-average-difference) |
+## Linked List
+|  |
+| ------- |
+| [0086-partition-list](https://github.com/varshithboorla/leetcode-solutions/tree/master/0086-partition-list) |
 <!---LeetCode Topics End-->
