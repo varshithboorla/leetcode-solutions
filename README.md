@@ -167,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1154-day-of-the-year](https://github.com/varshithboorla/leetcode-solutions/tree/master/1154-day-of-the-year) |
 | [1408-string-matching-in-an-array](https://github.com/varshithboorla/leetcode-solutions/tree/master/1408-string-matching-in-an-array) |
 | [1556-thousand-separator](https://github.com/varshithboorla/leetcode-solutions/tree/master/1556-thousand-separator) |
+| [1768-merge-strings-alternately](https://github.com/varshithboorla/leetcode-solutions/tree/master/1768-merge-strings-alternately) |
 | [1844-replace-all-digits-with-characters](https://github.com/varshithboorla/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 ## Simulation
 |  |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/varshithboorla/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0086-partition-list](https://github.com/varshithboorla/leetcode-solutions/tree/master/0086-partition-list) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/varshithboorla/leetcode-solutions/tree/master/1679-max-number-of-k-sum-pairs) |
+| [1768-merge-strings-alternately](https://github.com/varshithboorla/leetcode-solutions/tree/master/1768-merge-strings-alternately) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/varshithboorla/leetcode-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Number Theory
 |  |
