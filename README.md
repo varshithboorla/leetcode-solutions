@@ -164,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1154-day-of-the-year](https://github.com/varshithboorla/leetcode-solutions/tree/master/1154-day-of-the-year) |
 | [1408-string-matching-in-an-array](https://github.com/varshithboorla/leetcode-solutions/tree/master/1408-string-matching-in-an-array) |
 | [1556-thousand-separator](https://github.com/varshithboorla/leetcode-solutions/tree/master/1556-thousand-separator) |
+| [1844-replace-all-digits-with-characters](https://github.com/varshithboorla/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 ## Simulation
 |  |
 | ------- |
