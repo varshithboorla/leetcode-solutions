@@ -1,17 +1,7 @@
 class Solution {
     public int maxVowels(String s, int k) {
-        if(s.length()<=k){
-            int vowels = 0;
-            for(int i=0;i<s.length();i++){
-                char lower = s.charAt(i);
-                if(lower == 'a' || lower == 'e' || lower == 'i' || lower == 'o' || lower == 'u'){
-                    vowels++;
-                }
-            }
-            return vowels;
-        }
         int max = 0;
-        for(int i=0;i<k;i++){
+        for(int i=0;i<k && i<s.length();i++){
             char lower = s.charAt(i);
             if(lower == 'a' || lower == 'e' || lower == 'i' || lower == 'o' || lower == 'u'){
                 max++;
@@ -29,7 +19,6 @@ class Solution {
             if(h == 'a' || h == 'e' || h == 'i' || h == 'o' || h == 'u'){
                 count++;
             }
-            System.out.print(count+" ");
             max = Math.max(count,max);
         }
         return max;
