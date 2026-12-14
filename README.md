@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/varshithboorla/leetcode-solutions/tree/master/0219-contains-duplicate-ii) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/varshithboorla/leetcode-solutions/tree/master/0718-maximum-length-of-repeated-subarray) |
+| [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/varshithboorla/leetcode-solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/varshithboorla/leetcode-solutions/tree/master/0771-jewels-and-stones) |
 | [1154-day-of-the-year](https://github.com/varshithboorla/leetcode-solutions/tree/master/1154-day-of-the-year) |
 | [1408-string-matching-in-an-array](https://github.com/varshithboorla/leetcode-solutions/tree/master/1408-string-matching-in-an-array) |
+| [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/varshithboorla/leetcode-solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1556-thousand-separator](https://github.com/varshithboorla/leetcode-solutions/tree/master/1556-thousand-separator) |
 | [1768-merge-strings-alternately](https://github.com/varshithboorla/leetcode-solutions/tree/master/1768-merge-strings-alternately) |
 | [1844-replace-all-digits-with-characters](https://github.com/varshithboorla/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
