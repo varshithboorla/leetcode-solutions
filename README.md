@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/varshithboorla/leetcode-solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/varshithboorla/leetcode-solutions/tree/master/0213-house-robber-ii) |
 | [0219-contains-duplicate-ii](https://github.com/varshithboorla/leetcode-solutions/tree/master/0219-contains-duplicate-ii) |
+| [0605-can-place-flowers](https://github.com/varshithboorla/leetcode-solutions/tree/master/0605-can-place-flowers) |
 | [0645-set-mismatch](https://github.com/varshithboorla/leetcode-solutions/tree/master/0645-set-mismatch) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/varshithboorla/leetcode-solutions/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/varshithboorla/leetcode-solutions/tree/master/0950-reveal-cards-in-increasing-order) |
@@ -307,4 +308,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0086-partition-list](https://github.com/varshithboorla/leetcode-solutions/tree/master/0086-partition-list) |
+## Greedy
+|  |
+| ------- |
+| [0605-can-place-flowers](https://github.com/varshithboorla/leetcode-solutions/tree/master/0605-can-place-flowers) |
 <!---LeetCode Topics End-->
