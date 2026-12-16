@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1757-recyclable-and-low-fat-products](https://github.com/varshithboorla/leetcode-solutions/tree/master/1757-recyclable-and-low-fat-products) |
 | [1789-primary-department-for-each-employee](https://github.com/varshithboorla/leetcode-solutions/tree/master/1789-primary-department-for-each-employee) |
 | [1890-the-latest-login-in-2020](https://github.com/varshithboorla/leetcode-solutions/tree/master/1890-the-latest-login-in-2020) |
+| [1907-count-salary-categories](https://github.com/varshithboorla/leetcode-solutions/tree/master/1907-count-salary-categories) |
 | [1934-confirmation-rate](https://github.com/varshithboorla/leetcode-solutions/tree/master/1934-confirmation-rate) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/varshithboorla/leetcode-solutions/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 | [3475-dna-pattern-recognition](https://github.com/varshithboorla/leetcode-solutions/tree/master/3475-dna-pattern-recognition) |
