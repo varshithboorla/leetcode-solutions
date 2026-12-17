@@ -1,20 +1,25 @@
 class Solution {
     public int[] productExceptSelf(int[] nums) {
-        int prod = 1;
-        int count0 = 0;
-        int prodn0 = 1;
+        int m = 1;
+        boolean is = false;
+        int count=0;
         for(int i=0;i<nums.length;i++){
-            if(nums[i]==0&&count0==0){
-                count0++;
-                prodn0 = prod;
-            }else if(nums[i]==0) count0++;
-            else if(count0>0 && nums[i]!=0) prodn0 *= nums[i];
-            prod *=nums[i];
+            if(nums[i]==0){ is = true;count++;continue;}
+            m*=nums[i];
         }
-        for(int i=0;i<nums.length;i++){
-            if(nums[i]==0&&count0==1) nums[i] = prodn0;
-            else if(nums[i]==0) nums[i] = prod;
-            else nums[i] = (prod)/nums[i];
+        if(is == true){
+            for(int i=0;i<nums.length;i++){
+                if(count>1){
+                    nums[i] = 0;
+                }else if(count==1){
+                    if(nums[i]==0) nums[i]=m;
+                    else nums[i] = 0;
+                }
+            }
+        }else{
+            for(int i=0;i<nums.length;i++){
+                nums[i] = m/nums[i];
+            }
         }
         return nums;
     }
